@@ -1,0 +1,15 @@
+# Visual Studio 缓存
+.vs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 项目生成的文件（大文件或临时文件）
+vector_index.faiss
+chunks_meta.json
+logs/
+*.jsonl
+.env
+D:/ml_data/
